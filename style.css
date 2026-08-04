@@ -1,0 +1,78 @@
+body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    background-color: rgba(0, 0, 0, 0.897);
+}
+
+.main-container {
+    display: flex;
+    /* height: 100vh; */
+    margin: auto;
+}
+
+.img-sidebar {
+    display: block;
+    width: 20%;
+    height: 100vh;
+    background-image: url(Images/maxim-tolchinskiy-jGpfmz9ORwc-unsplash.jpg);
+    background-size: cover;
+}
+
+.odin-logo {
+    width: 100%;
+    background-color: hsla(0, 0%, 0%, 0.925);
+    background-image: url(Images/odin-lined.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: .75;
+}
+
+.form-container {
+    height: 100vh;
+    width: 50%;
+    padding-bottom: 1em;
+    background-color: hsla(0, 0%, 100%, 0.952);
+}
+
+.input-field {
+    padding-left: 40px;
+    padding-top: 16px;
+    background-color: white;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.158);
+}
+
+.input-field > input {
+    background-color: rgb(252, 252, 252);
+    margin-right: 45px;
+    width: 200px;
+    border: solid 1px rgba(0, 0, 0, 0.158);
+    border-radius: 4px;
+    padding: 6px;
+}
+
+.input-field > input:focus {
+    outline: none;
+    border: solid 2px rgb(131, 170, 255);
+    box-shadow: 2px 2px 3px rgba(0,0,0,0.5);
+}
+
+.submit-field {
+    padding-left: 40px;
+    padding-top: 30px; 
+}
+
+.submit-button {
+    cursor: pointer;
+    color: white;
+    background-color: rgb(89, 180, 255);
+    border-radius: 6px;
+    padding: 10px 42px;
+    border: none;
+    font-weight: 800;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.308);
+}
+
+h2 {
+    margin: 0;
+}
